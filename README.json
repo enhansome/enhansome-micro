@@ -47,8 +47,8 @@
                 "id": 23059630,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-19T18:21:55Z",
-                "open_issues": 36,
+                "last_commit": "2026-12-01T23:15:41Z",
+                "open_issues": 38,
                 "owner": "pillarjs",
                 "repo": "router",
                 "stars": 450,
@@ -1945,7 +1945,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T19:34:51.304Z",
+    "last_updated": "2026-12-02T03:14:00.536Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome things regarding zeit's micro.",
